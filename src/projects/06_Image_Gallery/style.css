@@ -1,0 +1,7 @@
+@import "tailwindcss";
+@plugin "@iconify/tailwind4";
+
+.showBtn {
+  @apply -translate-x-14 -translate-y-20 scale-100 opacity-100;
+  /* transition: transform 0.2s; */
+}

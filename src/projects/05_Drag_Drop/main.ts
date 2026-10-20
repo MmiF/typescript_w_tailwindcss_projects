@@ -1,5 +1,5 @@
 import "./style.css";
-import backHomeBtn from "./backHomeBtn";
+import backHomeBtn from "../../utils/backHomeBtn";
 import checkAccessiblity from "./Drag&DropAccessibility";
 
 backHomeBtn();

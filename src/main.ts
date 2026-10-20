@@ -52,6 +52,15 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
 
   </li>
 
+  <li class="block aura aura-holo p-0.5 list-row bg-slate-700 transition-transform hover:-translate-y-1">
+    
+        <a href="./src/projects/06_Image_Gallery/index.html" class="card bg-base-100 flex flex-row items-center gap-5 w-full py-6">
+            <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">01</div>
+            <div>Image Gallery</div>
+        </a>
+
+  </li>
+  
 </ul>
  
 </section>
