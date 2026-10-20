@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@iconify-json/bi": "^1.2.7",
+    "@iconify/tailwind4": "^1.2.3",
     "@types/node": "^26.1.2",
     "fast-glob": "^3.3.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
