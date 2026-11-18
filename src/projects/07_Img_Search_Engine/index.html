@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Search Engine</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1 class="mt-12 text-center text-5xl font-semibold">
+      Image Search Engine
+    </h1>
+
+    <form class="my-10 flex items-center justify-center">
+      <div class="-gap-3 flex">
+        <input
+          type="text"
+          name="text"
+          placeholder="Search..."
+          class="border border-r-0 p-2"
+        />
+        <button
+          class="cursor-pointer bg-rose-400 px-4 py-2 text-lg font-bold active:bg-rose-300"
+        >
+          btn Search
+        </button>
+      </div>
+    </form>
+
+    <!-- BackHome Btn -->
+    <div>
+      <button
+        class="display-h-btn fixed right-4 bottom-4 h-15 w-15 cursor-pointer rounded-full bg-slate-200 font-bold transition-all hover:bg-slate-800 hover:text-white hover:outline-1 hover:outline-white active:bg-slate-600"
+      >
+        Home
+      </button>
+      <a
+        href="/index.html"
+        class="absolute right-0 bottom-0 flex h-12 w-12 scale-0 cursor-pointer items-center justify-center rounded-full border-2 bg-red-400 text-2xl font-bold opacity-0 transition-all hover:border-slate-200 hover:bg-slate-800 hover:text-teal-400"
+      >
+        <span class="">H</span>
+      </a>
+    </div>
+
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>
