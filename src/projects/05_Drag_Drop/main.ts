@@ -1,9 +1,11 @@
 import "./style.css";
 import backHomeBtn from "../../utils/backHomeBtn";
 import checkAccessiblity from "./Drag&DropAccessibility";
+import enableTouchDragAndDrop from "./Drag&DropTouch";
 
 backHomeBtn();
 checkAccessiblity();
+enableTouchDragAndDrop();
 
 const ulBoxes: NodeListOf<HTMLUListElement> = document.querySelectorAll("ul");
 let draggedItem: HTMLLIElement | null = null;

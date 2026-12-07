@@ -13,7 +13,7 @@ function checkAccessbility() {
 
   function handleAccessibility(btn: HTMLButtonElement) {
     const liElm = btn.closest("li") as HTMLLIElement;
-    const currentUl = btn.parentElement?.parentElement;
+    const currentUl = liElm.parentElement;
     const targetUlElm = currentUl === ulElms[0] ? ulElms[1] : ulElms[0];
 
     if (targetUlElm) {

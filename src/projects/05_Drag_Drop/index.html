@@ -4,17 +4,22 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Drag & Drop</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body class="min-h-screen bg-linear-130 from-blue-950 to-purple-950">
-    <h1 class="p-10 text-center text-6xl text-white">
+    <h1
+      class="p-10 text-center text-xl text-white sm:text-4xl md:text-5xl lg:text-6xl"
+    >
       Drag & Drop W Accessibility
     </h1>
-    <section class="flex w-full justify-center gap-x-10 py-20 text-white">
+    <section
+      class="flex w-full flex-col items-center justify-center gap-4 gap-x-10 text-white sm:flex-row sm:py-20"
+    >
       <ul
         class="h-80 w-48 border border-dashed border-white text-sm font-medium"
       >
         <li
-          class="m-2 cursor-grab bg-purple-400 p-5"
+          class="m-2 flex cursor-grab items-center gap-1 bg-purple-400 p-5"
           draggable="true"
           tabindex="0"
         >
@@ -32,7 +37,7 @@
           </button>
         </li>
         <li
-          class="m-2 cursor-grab bg-purple-400 p-5"
+          class="m-2 flex cursor-grab items-center gap-1 bg-purple-400 p-5"
           draggable="true"
           tabindex="0"
         >
@@ -50,7 +55,7 @@
           </button>
         </li>
         <li
-          class="m-2 cursor-grab bg-purple-400 p-5"
+          class="m-2 flex cursor-grab items-center gap-1 bg-purple-400 p-5"
           draggable="true"
           tabindex="0"
         >
@@ -68,7 +73,7 @@
           </button>
         </li>
         <li
-          class="m-2 cursor-grab bg-purple-400 p-5"
+          class="m-2 flex cursor-grab items-center gap-1 bg-purple-400 p-5"
           draggable="true"
           tabindex="0"
         >
