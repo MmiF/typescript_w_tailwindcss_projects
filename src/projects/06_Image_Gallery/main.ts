@@ -1,10 +1,11 @@
-import "./style.css";
 import backHomeBtn from "../../utils/backHomeBtn";
 
-imageGallery();
+document.addEventListener("DOMContentLoaded", () => {
+  backHomeBtn();
+  imageGallery();
+});
 
 function imageGallery(): void {
-  backHomeBtn();
   const gallery = document.querySelector<HTMLElement>(".gallery");
   const leftBtn = document.querySelector<HTMLButtonElement>(".left-btn");
   const rightBtn = document.querySelector<HTMLButtonElement>(".right-btn");
