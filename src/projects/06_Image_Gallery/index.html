@@ -4,55 +4,58 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Image Gallery</title>
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body class="flex min-h-screen justify-center bg-slate-800">
     <!-- Image Gallery Container -->
-    <section class="gallery mt-30 flex w-7xl scrollbar-none overflow-x-auto">
-      <div class="mr-5 flex flex-none snap-mandatory gap-8 scroll-smooth">
-        <span
+    <section
+      class="gallery mt-30 flex w-7xl snap-x snap-proximity scrollbar-none overflow-x-auto"
+    >
+      <div class="flex flex-none gap-8">
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img.jpg"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img2.jpg"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img3.jpg"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img4.jpg"
             alt=""
         /></span>
 
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img5.webp"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img6.webp"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img.jpg"
             alt=""
         /></span>
-        <span
+        <span class="snap-center"
           ><img
             class="h-120 w-100 cursor-pointer grayscale-100 transition-all duration-600 hover:scale-105 hover:grayscale-0"
             src="/src/assets/img/img2.jpg"
@@ -64,14 +67,14 @@
     <!-- Next and prev buttons for img Gallery -->
     <div class="btn-container">
       <button
-        class="left-btn absolute top-80 left-80 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
+        class="left-btn absolute top-80 left-50 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
       >
         <span
           class="icon-[bi--arrow-left] cursor-pointer px-6 py-6 font-bold text-white active:text-slate-400"
         ></span>
       </button>
       <button
-        class="right-btn absolute top-80 right-80 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
+        class="right-btn absolute top-80 right-50 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
       >
         <span
           class="icon-[bi--arrow-right] cursor-pointer px-6 py-6 font-bold text-white active:text-slate-400"
