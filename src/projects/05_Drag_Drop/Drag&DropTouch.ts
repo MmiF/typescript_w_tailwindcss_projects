@@ -39,13 +39,18 @@ function enableTouchDragAndDrop() {
       activeItem.classList.add("opacity-30");
 
       const clone = li.cloneNode(true) as HTMLElement;
-      clone.style.position = "fixed";
       clone.style.left = `${rect.left}px`;
       clone.style.top = `${rect.top}px`;
-      clone.style.width = `${rect.width}px`;
-      clone.style.pointerEvents = "none";
-      clone.style.zIndex = "50";
-      clone.classList.add("shadow-xl", "scale-105");
+      clone.classList.add(
+        "fixed",
+        "m-2",
+        "flex",
+        "cursor-grab",
+        "items-center",
+        "gap-1",
+        "bg-purple-400",
+        "p-5",
+      );
       document.body.appendChild(clone);
       floatingClone = clone;
     });
