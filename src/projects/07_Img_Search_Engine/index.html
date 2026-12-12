@@ -7,25 +7,41 @@
     <link rel="stylesheet" href="./style.css" />
   </head>
   <body>
-    <h1 class="mt-12 text-center text-5xl font-semibold">
+    <h1 class="mt-12 text-center text-5xl font-semibold text-white">
       Image Search Engine
     </h1>
+    <!-- Search Form -->
+    <section>
+      <form class="my-10 flex items-center justify-center">
+        <div class="-gap-1 flex">
+          <input
+            type="text"
+            name="text"
+            placeholder="Search..."
+            class="h-12 w-80 rounded-l-xl border border-white px-4 text-lg text-white outline-none focus:bg-slate-700"
+          />
+          <button
+            class="relative z-10 -ml-0.5 cursor-pointer overflow-hidden rounded-r-xl bg-rose-400 px-4 py-2 text-lg font-bold text-black transition-all duration-500 after:absolute after:top-16 after:right-12 after:h-5 after:w-5 after:rounded-full after:bg-slate-700 after:transition-all after:duration-500 after:content-[''] hover:text-rose-400 hover:after:scale-1000"
+          >
+            <span class="relative z-10"> btn Search </span>
+          </button>
+        </div>
+      </form>
 
-    <form class="my-10 flex items-center justify-center">
-      <div class="-gap-3 flex">
-        <input
-          type="text"
-          name="text"
-          placeholder="Search..."
-          class="border border-r-0 p-2"
-        />
-        <button
-          class="cursor-pointer bg-rose-400 px-4 py-2 text-lg font-bold active:bg-rose-300"
-        >
-          btn Search
-        </button>
-      </div>
-    </form>
+      <article>
+        <div
+          id="searchRes"
+          class="flex flex-wrap items-center justify-center"
+        ></div>
+        <div class="search-more-btn hidden text-center">
+          <button
+            class="cursor-pointer rounded-xl bg-rose-400 px-4 py-2 text-lg font-bold text-black transition-all hover:text-slate-600"
+          >
+            <span class="relative z-10"> btn Search </span>
+          </button>
+        </div>
+      </article>
+    </section>
 
     <!-- BackHome Btn -->
     <div>
