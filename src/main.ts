@@ -46,7 +46,7 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <li class="block aura aura-rainbow p-0.5 list-row bg-slate-700 transition-all hover:-translate-y-1">
 
     <a href="./src/projects/05_Drag_Drop/index.html" class="card bg-base-100 flex flex-row items-center gap-5 w-full py-6">
-      <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">03</div>
+      <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">05</div>
       <div>Drag & Drop</div>
     </a>
 
@@ -55,12 +55,22 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   <li class="block aura aura-holo p-0.5 list-row bg-slate-700 transition-transform hover:-translate-y-1">
     
         <a href="./src/projects/06_Image_Gallery/index.html" class="card bg-base-100 flex flex-row items-center gap-5 w-full py-6">
-            <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">01</div>
+            <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">06</div>
             <div>Image Gallery</div>
         </a>
 
   </li>
   
+  
+  <li class="block aura aura-rainbow p-0.5 list-row bg-slate-700 transition-transform hover:-translate-y-1">
+    
+        <a href="./src/projects/07_Img_Search_Engine/index.html" class="card bg-base-100 flex flex-row items-center gap-5 w-full py-6">
+            <div class="text-4xl font-thin opacity-30 pl-3 tabular-nums">07</div>
+            <div>Image Search Engine</div>
+        </a>
+
+  </li>
+
 </ul>
  
 </section>
