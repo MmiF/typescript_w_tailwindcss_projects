@@ -1,3 +1,4 @@
+import "./backHomeBtn.css";
 function backHomeBtn() {
   const bhBtn = document.querySelector(".display-h-btn")!;
 
