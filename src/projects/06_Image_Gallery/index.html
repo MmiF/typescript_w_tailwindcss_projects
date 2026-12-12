@@ -9,7 +9,7 @@
   <body class="flex min-h-screen justify-center bg-slate-800">
     <!-- Image Gallery Container -->
     <section
-      class="gallery mt-30 flex w-7xl snap-x snap-proximity scrollbar-none overflow-x-auto"
+      class="gallery relative mt-30 flex w-sm snap-x snap-proximity scrollbar-none overflow-x-auto lg:w-215 xl:w-7xl"
     >
       <div class="flex flex-none gap-8">
         <span class="snap-center"
@@ -65,16 +65,16 @@
     </section>
 
     <!-- Next and prev buttons for img Gallery -->
-    <div class="btn-container">
+    <div class="btn-container relative">
       <button
-        class="left-btn absolute top-80 left-50 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
+        class="left-btn absolute top-150 right-50 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white lg:right-150 xl:right-200 2xl:top-80 2xl:right-325"
       >
         <span
           class="icon-[bi--arrow-left] cursor-pointer px-6 py-6 font-bold text-white active:text-slate-400"
         ></span>
       </button>
       <button
-        class="right-btn absolute top-80 right-50 -order-1 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white"
+        class="right-btn absolute top-150 -left-45 m-2 inline-flex h-fit rounded-full border-2 border-dotted border-white lg:-left-69 xl:-left-123 2xl:top-80 2xl:left-0"
       >
         <span
           class="icon-[bi--arrow-right] cursor-pointer px-6 py-6 font-bold text-white active:text-slate-400"
