@@ -46,8 +46,9 @@ function imgEngine() {
   let imgRes: APIImgType[] = [];
   const formEl = document.querySelector("form") as HTMLFormElement;
   const searchResDiv = document.querySelector("#searchRes") as HTMLDivElement;
-  const srchMoreBtnContainer =
-    document.querySelector<HTMLDivElement>(".search-more-btn");
+  const srchMoreBtnContainer = document.querySelector(
+    ".search-more-btn",
+  ) as HTMLDivElement;
 
   // get value of input and set it on params query key
   function handleForm(e: SubmitEvent) {
@@ -99,8 +100,14 @@ function imgEngine() {
         searchResDiv.append(divEl);
       });
     }
+    displayShowMoreBtn();
   }
-
+  // display show more button whenever we got imgs
+  function displayShowMoreBtn() {
+    if (imgRes.length > 0) {
+      srchMoreBtnContainer.classList.remove("hidden");
+    }
+  }
   formEl.addEventListener("submit", handleForm);
 }
 
