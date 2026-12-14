@@ -1,27 +1,18 @@
 // Back home button
 import backHomeBtn from "../../utils/backHomeBtn";
-
 // type for env
 import { env } from "../../env";
-
 // create clean url params
 const params = new URLSearchParams({
   page: "1",
   query: "",
   client_id: env.VITE_UNSPLASH_ACCESS_KEY,
 });
-
 // types
 type ImgUrlType = {
   reqular: string;
   full: string;
 };
-// type LinkImgType = {
-//   urls: {
-//     regular: string;
-//   };
-// };
-
 interface APIImgType {
   alt_description: string | null;
   urls: ImgUrlType;
@@ -31,7 +22,6 @@ interface UnsplashSearchResponse {
   total_pages: number;
   results: APIImgType[];
 }
-
 // async function
 async function getImgFromAPI(
   url: string,
@@ -54,7 +44,7 @@ async function getImgFromAPI(
 // main function
 function imgEngine() {
   backHomeBtn();
-  const imgRes: APIImgType[] = [];
+  let imgRes: APIImgType[] = [];
   const formEl = document.querySelector("form") as HTMLFormElement;
   const searchResDiv = document.querySelector("#searchRes") as HTMLDivElement;
   const srchMoreBtnContainer =
@@ -63,6 +53,10 @@ function imgEngine() {
   // get value of input and set it on params query key
   function handleForm(e: SubmitEvent) {
     e.preventDefault();
+
+    while (searchResDiv.firstElementChild) {
+      searchResDiv.firstElementChild.remove();
+    }
 
     const target = e.target as HTMLFormElement;
 
@@ -76,8 +70,8 @@ function imgEngine() {
       return alert("please provide a value in input...");
     }
     getImgsArr();
+    params.set("query", "");
   }
-
   // request API to get an Array of imgs
   async function getImgsArr() {
     const imgData = await getImgFromAPI(
@@ -88,20 +82,24 @@ function imgEngine() {
       imgRes.push(...imgData.results);
     }
     displayImgs();
+    imgRes = [];
   }
+  // Display images on screen
   function displayImgs() {
-    const divEl = document.createElement("div");
-
     if (imgRes.length > 0) {
       imgRes.forEach((img) => {
+        const divEl = document.createElement("div");
         const imgEl = document.createElement("img");
         console.log(img);
         imgEl.alt = img.alt_description ?? "Picsum image.";
         imgEl.src = img.urls.full;
+        imgEl.classList.add("object-fit", "w-full", "h-full");
         divEl.append(imgEl);
+        divEl.classList.add("w-130", "h-100");
+
+        searchResDiv.append(divEl);
       });
     }
-    searchResDiv.append(divEl);
   }
 
   formEl.addEventListener("submit", handleForm);
