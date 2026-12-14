@@ -43,7 +43,6 @@ async function getImgFromAPI(
 }
 // main function
 function imgEngine() {
-  backHomeBtn();
   let imgRes: APIImgType[] = [];
   const formEl = document.querySelector("form") as HTMLFormElement;
   const searchResDiv = document.querySelector("#searchRes") as HTMLDivElement;
@@ -104,4 +103,8 @@ function imgEngine() {
 
   formEl.addEventListener("submit", handleForm);
 }
-imgEngine();
+
+document.addEventListener("DOMContentLoaded", () => {
+  backHomeBtn();
+  imgEngine();
+});
