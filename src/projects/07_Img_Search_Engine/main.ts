@@ -41,7 +41,7 @@ async function getImgFromAPI(
     return errorRes;
   }
 }
-// main function
+// main function (FC)
 function imgEngine() {
   let imgRes: APIImgType[] = [];
   const formEl = document.querySelector("form") as HTMLFormElement;
@@ -70,7 +70,6 @@ function imgEngine() {
       return alert("please provide a value in input...");
     }
     getImgsArr();
-    params.set("query", "");
   }
   // request API to get an Array of imgs
   async function getImgsArr() {
@@ -104,11 +103,22 @@ function imgEngine() {
   }
   // display show more button whenever we got imgs
   function displayShowMoreBtn() {
-    if (imgRes.length > 0) {
+    if (
+      imgRes.length > 0 &&
+      srchMoreBtnContainer.classList.contains("hidden")
+    ) {
       srchMoreBtnContainer.classList.remove("hidden");
     }
   }
+  // Get more image button which increase page number
+  function getMoreImg() {
+    let page = Number(params.get("page"));
+    params.set("page", String(++page));
+    getImgsArr();
+  }
+
   formEl.addEventListener("submit", handleForm);
+  srchMoreBtnContainer.addEventListener("click", getMoreImg);
 }
 
 document.addEventListener("DOMContentLoaded", () => {
